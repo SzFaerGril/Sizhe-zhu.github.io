@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chalcone Synthesis | Sizhe Zhu</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.project-detail h1{font-size:clamp(32px,5vw,46px);line-height:1.25;margin:24px 0}
+.project-detail h2{margin-top:48px}
+.project-detail p{font-size:20px}
+.project-detail .meta{font-size:17px;color:#666;line-height:1.8}
+.project-detail a{color:#2b6cb0}
+.project-detail figure{margin:30px 0}
+.project-detail figure img{display:block;max-width:100%;height:auto;margin:auto}
+.project-detail figcaption{font-size:16px;color:#666;margin-top:12px}
+.project-detail table{width:100%;border-collapse:collapse;font-size:18px}
+.project-detail th,.project-detail td{text-align:left;padding:12px 8px;border-bottom:1px solid #ddd}
+.project-detail iframe{width:100%;height:75vh;border:1px solid #ddd}
+.project-detail .back{font-size:17px;text-decoration:none}
+@media(max-width:650px){nav a{font-size:18px;margin:0 8px}.project-detail p{font-size:18px}.project-detail table{font-size:15px}}
+</style>
+</head>
+<body>
+<nav><a href="../index.html#preface">About</a><a href="../experiences.html">Experiences</a><a href="../projects.html">Projects</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a></nav>
+<main class="project-detail">
+<a class="back" href="../projects.html">← Back to Projects</a>
+<h1>Claisen–Schmidt Synthesis of Chalcones and Partition Coefficient Determination of Paracetamol and Phenacetin</h1>
+<p class="meta">April 2026 · PHS2191 – Laboratory Techniques in Pharmaceutical Science I<br>AY2025/2026, Semester II · National University of Singapore<br>Authors: S Bahira Banu and Zhu Sizhe</p>
+<p class="meta">Project completed under the supervision and with the generous assistance of Mr Eng Chun Heng and Dr Denovan Neo.</p>
+<h2>Project Overview</h2>
+<p>This project explored the synthesis, structural characterisation and physicochemical properties of pharmaceutically relevant small molecules.</p>
+<p>Two chalcone derivatives, 4,4′-dimethylchalcone and 4-chloro-4′-methylchalcone, were synthesised via base-catalysed Claisen–Schmidt condensation and characterised using thin-layer chromatography (TLC), melting point determination, infrared (IR) spectroscopy and ¹H NMR spectroscopy.</p>
+<p>Building upon the experimental findings, a library of 15 chalcone derivatives was rationally designed as prospective inhibitors of human topoisomerase IIα, exploring the effects of aromatic substitution, heterocycle incorporation and hydrophobic side-chain modification. The proposed compounds were not experimentally validated.</p>
+<p>The project additionally investigated the lipophilicity of paracetamol and phenacetin using the shake-flask method coupled with UV–Vis spectrophotometry, integrating experimental pharmaceutical chemistry with principles of medicinal chemistry and drug discovery.</p>
+<h2>Selected Findings</h2>
+<table><thead><tr><th>Chalcone derivative</th><th>Isolated yield</th><th>Melting point (°C)</th></tr></thead><tbody><tr><td>4,4′-Dimethylchalcone</td><td>68.1%</td><td>128.2–129.7</td></tr><tr><td>4-Chloro-4′-methylchalcone</td><td>61.6%</td><td>148.7–149.6</td></tr></tbody></table>
+<p>Diagnostic ¹H NMR coupling constants of approximately 16 Hz supported trans-alkene geometry in both products. The measured log D at pH 7.4 was 0.258 for paracetamol and 1.16 for phenacetin, consistent with the greater lipophilicity of phenacetin, although both values were lower than literature benchmarks.</p>
+<h2>My Contribution</h2>
+<p>I contributed the results and discussion sections of this collaborative report, accounting for 50% of the group work.</p>
+<section id="figures" hidden><h2>Selected Figures</h2>
+<figure hidden><img data-src="../documents/chalcone-synthesis.png" alt="Scheme 2. Claisen–Schmidt synthesis of the two chalcone derivatives."><figcaption>Scheme 2. Claisen–Schmidt synthesis of the two chalcone derivatives.</figcaption></figure>
+<figure hidden><img data-src="../documents/chalcone-tlc.png" alt="Figure 2. Thin-layer chromatography analysis of A1 and A2."><figcaption>Figure 2. Thin-layer chromatography analysis of A1 and A2.</figcaption></figure>
+<figure hidden><img data-src="../documents/chalcone-ir.png" alt="Figure 3. Annotated IR spectrum of A2."><figcaption>Figure 3. Annotated IR spectrum of A2.</figcaption></figure>
+<figure hidden><img data-src="../documents/chalcone-nmr.png" alt="Figure 7 (a–b). Full and expanded aromatic-region ¹H NMR spectra of A1."><figcaption>Figure 7 (a–b). Full and expanded aromatic-region ¹H NMR spectra of A1.</figcaption></figure>
+<figure hidden><img data-src="../documents/chalcone-library.png" alt="Figure 10. Proposed library of 15 chalcone derivatives grouped by structural modification strategy."><figcaption>Figure 10. Proposed library of 15 chalcone derivatives grouped by structural modification strategy.</figcaption></figure>
+</section>
+<section><h2>Full Laboratory Report</h2>
+<p id="report-pending" class="meta">The public version of the report is not yet available.</p>
+<div id="report-viewer" hidden><p><a href="../documents/chalcone-report.pdf" download>Download PDF</a> · <a href="../documents/chalcone-report.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a></p><iframe title="Full laboratory report" loading="lazy"></iframe><p class="meta">The administrative cover page has been omitted to protect personal information.</p></div></section>
+<p><a class="back" href="../projects.html">← Back to Projects</a></p>
+</main>
+<script>
+document.querySelectorAll('img[data-src]').forEach(img=>{img.onload=()=>{img.closest('figure').hidden=false;document.getElementById('figures').hidden=false;};img.src=img.dataset.src;});
+fetch('../documents/chalcone-report.pdf',{method:'HEAD'}).then(r=>{if(r.ok && (r.headers.get('content-type')||'').includes('pdf')){document.querySelector('#report-viewer iframe').src='../documents/chalcone-report.pdf';document.getElementById('report-viewer').hidden=false;document.getElementById('report-pending').hidden=true;}}).catch(()=>{});
+</script>
+</body>
+</html>
