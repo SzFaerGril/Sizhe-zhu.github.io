@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antifouling Surfaces | Sizhe Zhu</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.project-detail h1{font-size:clamp(32px,5vw,46px);line-height:1.25;margin:24px 0}
+.project-detail h2{margin-top:48px}
+.project-detail p{font-size:20px}
+.project-detail .meta{font-size:17px;color:#666;line-height:1.8}
+.project-detail a{color:#2b6cb0}
+.project-detail figure{margin:30px 0}
+.project-detail figure img{display:block;max-width:100%;height:auto;margin:auto}
+.project-detail figcaption{font-size:16px;color:#666;margin-top:12px}
+.project-detail table{width:100%;border-collapse:collapse;font-size:18px}
+.project-detail th,.project-detail td{text-align:left;padding:12px 8px;border-bottom:1px solid #ddd}
+.project-detail iframe{width:100%;height:75vh;border:1px solid #ddd}
+.project-detail .back{font-size:17px;text-decoration:none}
+@media(max-width:650px){nav a{font-size:18px;margin:0 8px}.project-detail p{font-size:18px}.project-detail table{font-size:15px}}
+</style>
+</head>
+<body>
+<nav><a href="../index.html#preface">About</a><a href="../experiences.html">Experiences</a><a href="../projects.html">Projects</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a></nav>
+<main class="project-detail">
+<a class="back" href="../projects.html">← Back to Projects</a>
+<h1>Application of Antifouling Surfaces in Drug Delivery</h1>
+<p class="meta">Spring 2026 · PHS2105 – Principles of Pharmaceutical Formulations I<br>AY2025/2026, Semester II · National University of Singapore<br>Presentation: 31 March 2026 · Term paper: 15 April 2026</p>
+<p class="meta">Authors: Zhu Sizhe, Shen Yu Qi, Cloue Maximillien Xiu-Qi Henri, Jerome Chong Rui and Keara Kuar Wei Xuan.</p>
+<p class="meta">Project completed under the supervision of Associate Professor Rajamani Lakshminarayanan (Laxmi).</p>
+<h2>Project Overview</h2>
+<p>This review examines antifouling surface engineering as a strategy to improve the biological performance and clinical translation of nanoparticle-based drug delivery systems.</p>
+<p>It explores protein corona formation and its pharmacological consequences, the mechanisms and immunological limitations of conventional PEGylation, and emerging alternatives, including zwitterionic polymers and cell membrane-based biomimetic coatings.</p>
+<p>The review further evaluates translational challenges and future directions, with particular emphasis on machine learning-guided surface design and multifunctional antifouling materials.</p>
+<h2>Key Scientific Themes</h2>
+<ul><li><strong>Protein corona:</strong> dynamic protein adsorption, opsonisation, clearance, ligand masking and immune interactions.</li><li><strong>PEGylation:</strong> hydration and steric shielding, anti-PEG antibodies, accelerated blood clearance and complement activation-related pseudoallergy.</li><li><strong>Emerging strategies:</strong> PEG derivatives, alternative polymers, zwitterionic materials and biomimetic coatings.</li><li><strong>Translation:</strong> manufacturing and regulatory considerations, machine learning-guided design and multifunctional materials.</li></ul>
+<h2>My Contribution</h2><p>Contributed extensively throughout the project, including conceptualisation, literature review, scientific writing, critical evaluation and manuscript revision.</p>
+<section><h2>Full Term Paper</h2><p id="review-pending" class="meta">Public PDF not yet available.</p><div id="review-viewer" hidden><p><a href="../documents/antifouling-review.pdf" download>Download PDF</a> · <a href="../documents/antifouling-review.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a></p><iframe title="Full Term Paper" loading="lazy"></iframe></div></section>
+<section><h2>Presentation Slides</h2><p id="slides-pending" class="meta">Public PDF not yet available.</p><div id="slides-viewer" hidden><p><a href="../documents/antifouling-slides.pdf" download>Download PDF</a> · <a href="../documents/antifouling-slides.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a></p><iframe title="Presentation Slides" loading="lazy"></iframe></div></section><p><a class="back" href="../projects.html">← Back to Projects</a></p></main><script>
+for(const id of ['review','slides']){const url='../documents/antifouling-'+id+'.pdf';fetch(url,{method:'HEAD'}).then(r=>{if(r.ok&&(r.headers.get('content-type')||'').includes('pdf')){document.querySelector('#'+id+'-viewer iframe').src=url;document.getElementById(id+'-viewer').hidden=false;document.getElementById(id+'-pending').hidden=true;}}).catch(()=>{});}
+</script></body></html>
